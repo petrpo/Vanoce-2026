@@ -1,1 +1,3 @@
-Vesele Vanoce 2026
+Vánoce 2026 jsou pryč
+
+Šťastný nový rok
