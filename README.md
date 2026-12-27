@@ -1,3 +1,1 @@
-Vánoce 2026 jsou pryč
-
-Šťastný nový rok
+Šťastný nový rok 2027
